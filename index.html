@@ -336,7 +336,7 @@ a.btn{display:inline-flex;align-items:center;justify-content:center;text-decorat
   </div>
 
   <div class="cta" style="animation-delay:1.1s">
-    <a class="btn goldBtn" id="wa" href="#" target="_blank" rel="noopener">Agendar meu ritual</a>
+    <a class="btn goldBtn" id="wa" href="https://api.whatsapp.com/send?phone=5511987040213">Agendar meu ritual</a>
     <a class="btn lineBtn" href="https://www.estudiofarah.com" target="_blank" rel="noopener">Conhecer o estúdio</a>
   </div>
   <p class="addr" style="animation-delay:1.2s">Av. Presidente Kennedy, 3500, sala 1713, Boa Vista, São Caetano do Sul/SP · WhatsApp (11) 98704-0213</p>
@@ -368,7 +368,7 @@ $('buds').innerHTML=bd;
 // nome pelo link: #Ana ou #Maria-Clara
 const setName=()=>{const h=decodeURIComponent(location.hash.slice(1)).replace(/[-_]+/g,' ').trim();const n=h?h.replace(/(^|\s)\p{L}/gu,c=>c.toUpperCase()):'Carol';for(const id of['nome','nome2','nomeE'])$(id).textContent=n;
 const txt=`Olá! Ganhei de presente um ritual de Massoterapia Abhyanga em Anuloma no Estúdio Farah Zahrah (presente para ${n}) e gostaria de agendar.`;
-$('wa').href='https://wa.me/5511987040213?text='+encodeURIComponent(txt)};
+$('wa').href='https://api.whatsapp.com/send?phone=5511987040213&text='+encodeURIComponent(txt)};
 setName();addEventListener('hashchange',setName);
 
 // brilhos dourados subindo no fundo
